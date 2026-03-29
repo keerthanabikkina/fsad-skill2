@@ -1,0 +1,17 @@
+# Maven build output
+target/
+
+# Eclipse project files (optional — keep .project & .classpath for easy import)
+.settings/
+*.launch
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
